@@ -7233,5 +7233,32 @@
       32,
       35
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "filtered_mean": 129.55,
+    "sample_size": 512,
+    "filtered_size": 260,
+    "sigma": 0.0,
+    "solar_bz": null,
+    "solar_density": null,
+    "solar_speed": null,
+    "solar_temp": null,
+    "solar_score": 0.0,
+    "sigma_combined": 0.0,
+    "anomaly": false,
+    "sources": 2,
+    "btc_hash_prefix": "0000000000000000...",
+    "word": "",
+    "word_ja": "",
+    "lotto": [
+      3,
+      10,
+      12,
+      13,
+      14,
+      20,
+      26
+    ]
   }
 ]
