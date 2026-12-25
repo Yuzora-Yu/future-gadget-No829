@@ -7908,5 +7908,32 @@
       32,
       36
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "filtered_mean": 120.1128,
+    "sample_size": 512,
+    "filtered_size": 257,
+    "sigma": 2.2,
+    "solar_bz": null,
+    "solar_density": null,
+    "solar_speed": null,
+    "solar_temp": null,
+    "solar_score": 0.0,
+    "sigma_combined": 2.2,
+    "anomaly": true,
+    "sources": 2,
+    "btc_hash_prefix": "0000000000000000...",
+    "word": "MARK",
+    "word_ja": "記録せよ",
+    "lotto": [
+      8,
+      12,
+      13,
+      14,
+      16,
+      24,
+      26
+    ]
   }
 ]
