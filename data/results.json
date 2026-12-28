@@ -7989,5 +7989,32 @@
       27,
       36
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "filtered_mean": 118.7131,
+    "sample_size": 512,
+    "filtered_size": 244,
+    "sigma": 2.212,
+    "solar_bz": null,
+    "solar_density": null,
+    "solar_speed": null,
+    "solar_temp": null,
+    "solar_score": 0.0,
+    "sigma_combined": 2.212,
+    "anomaly": true,
+    "sources": 2,
+    "btc_hash_prefix": "0000000000000000...",
+    "word": "BRIDGE",
+    "word_ja": "架橋",
+    "lotto": [
+      6,
+      14,
+      18,
+      21,
+      24,
+      27,
+      31
+    ]
   }
 ]
