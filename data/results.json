@@ -8097,5 +8097,32 @@
       33,
       35
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "filtered_mean": 138.3,
+    "sample_size": 512,
+    "filtered_size": 260,
+    "sigma": 2.673,
+    "solar_bz": null,
+    "solar_density": null,
+    "solar_speed": null,
+    "solar_temp": null,
+    "solar_score": 0.0,
+    "sigma_combined": 2.673,
+    "anomaly": true,
+    "sources": 2,
+    "btc_hash_prefix": "0000000000000000...",
+    "word": "HIGH",
+    "word_ja": "上昇",
+    "lotto": [
+      5,
+      6,
+      8,
+      23,
+      24,
+      30,
+      32
+    ]
   }
 ]
